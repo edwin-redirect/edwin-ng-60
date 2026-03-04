@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>前往 AXA 個人專頁｜Edwin</title>
+
+  <!-- Open Graph for Facebook preview -->
+  <meta property="og:title" content="立即前往 AXA 個人專頁" />
+  <meta property="og:description" content="點擊或等待 1 秒自動跳轉至 AXA 個人專頁。若未跳轉，請按按鈕。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com/edwin-redirect" />
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/AXA_Logo.svg/512px-AXA_Logo.svg.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+
+  <!-- Minimal SEO -->
+  <meta name="description" content="本頁將帶你前往 AXA 個人專頁。若未自動跳轉，請按下方按鈕。">
+
+  <!-- (1) Meta refresh for simple redirect (fallback for JS 被關閉時) -->
+  <meta http-equiv="refresh" content="1; url=https://profile.axa.com.hk/edwin-ng-60">
+  <style>
+    :root{color-scheme:light dark}
+    body{font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', sans-serif; margin:0; padding:0;}
+    .wrap{min-height:100vh; display:grid; place-items:center; background:#f7f9fc;}
+    .card{background:#fff; border-radius:16px; padding:28px 24px; width:min(560px, 92%); box-shadow:0 10px 30px rgba(0,0,0,.07); text-align:center}
+    h1{font-size:22px; margin:6px 0 8px}
+    p{color:#444; line-height:1.6; margin:0 0 18px}
+    .btn{display:inline-block; padding:12px 18px; border-radius:10px; background:#0057ff; color:#fff; text-decoration:none; font-weight:600}
+    .hint{font-size:13px; color:#666; margin-top:12px}
+    img.logo{height:42px;}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <img class="logo" alt="AXA" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/AXA_Logo.svg/512px-AXA_Logo.svg.png"/>
+      <h1>正在前往 AXA 個人專頁</h1>
+      <p>1 秒後自動跳轉。如果沒有反應，請按下方按鈕。</p>
+      <!-- (2) Button for manual navigation -->
+      <p><a class="btn" href="https://profile.axa.com.hk/edwin-ng-60" rel="noopener">立即前往</a></p>
+      <p class="hint">若你是在 Facebook App 內，建議選擇「在外部瀏覽器開啟」。</p>
+    </div>
+  </div>
+
+  <!-- (3) JS redirect for更快體驗（會在 300ms 後觸發） -->
+  <script>
+    setTimeout(function(){
+      try{ window.location.replace('https://profile.axa.com.hk/edwin-ng-60'); }
+      catch(e){ window.location.href = 'https://profile.axa.com.hk/edwin-ng-60'; }
+    }, 300);
+  </script>
+</body>
+</html>
